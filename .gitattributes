@@ -1,0 +1,2 @@
+# store every file exactly as the game reads it (no line-ending conversion)
+* -text

@@ -1,0 +1,11 @@
+name=The Only Cure+ - Xanny Body fit
+id=TheOnlyCurePlusXannyBody
+icon=icon.png
+poster=poster.png
+author=Luke
+modversion=1.0.8
+versionMin=42.22
+require=\TheOnlyCurePlus,\XannyBody
+loadModAfter=\TheOnlyCurePlus,\XannyBody
+incompatible=\TheOnlyCurePlusTombBody
+description=Compatibility patch for The Only Cure+ and Xanny Body: stumps are cut from Xanny Body's own female and male bodies so shoulders, hips and limbs line up, and they use the character's Xanny skin texture (any face, tone, underwear/nude option and zombie decay stage). Load after The Only Cure+ and Xanny Body.

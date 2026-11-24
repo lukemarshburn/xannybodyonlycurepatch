@@ -1,0 +1,176 @@
+module TOCXanny
+{
+    imports
+    {
+        Base
+    }
+    /* Wound caps worn over The Only Cure+ stumps (Xanny Body patch). */
+    item StumpCap_Foot_L
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_Foot_L,
+        BodyLocation = tocxanny:CapLeg_L,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_Foot_R
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_Foot_R,
+        BodyLocation = tocxanny:CapLeg_R,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_ForeArm_L
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_ForeArm_L,
+        BodyLocation = tocxanny:CapArm_L,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_ForeArm_R
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_ForeArm_R,
+        BodyLocation = tocxanny:CapArm_R,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_Hand_L
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_Hand_L,
+        BodyLocation = tocxanny:CapArm_L,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_Hand_R
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_Hand_R,
+        BodyLocation = tocxanny:CapArm_R,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_LowerLeg_L
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_LowerLeg_L,
+        BodyLocation = tocxanny:CapLeg_L,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_LowerLeg_R
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_LowerLeg_R,
+        BodyLocation = tocxanny:CapLeg_R,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_UpperArm_L
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_UpperArm_L,
+        BodyLocation = tocxanny:CapArm_L,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_UpperArm_R
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_UpperArm_R,
+        BodyLocation = tocxanny:CapArm_R,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_UpperLeg_L
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_UpperLeg_L,
+        BodyLocation = tocxanny:CapLeg_L,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+    item StumpCap_UpperLeg_R
+    {
+        ItemType = base:clothing,
+        DisplayCategory = Amputation,
+        hidden = true,
+        ClothingItem = TOCXanny_StumpCap_UpperLeg_R,
+        BodyLocation = tocxanny:CapLeg_R,
+        Weight = 0,
+        Cosmetic = true,
+        Insulation = 0.0,
+        WindResistance = 0.0,
+        WaterResistance = 0.0,
+        CanHaveHoles = false,
+    }
+}

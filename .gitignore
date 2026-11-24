@@ -1,0 +1,11 @@
+# Source mods (other authors' work) - copy them here locally to rebuild, never commit them
+/TheOnlyCurePlus/
+/TheOnlyCurePlusTombBody/
+/XannyBody/
+
+# Regenerable previews and build logs
+/blender_preview/
+/tools/__pycache__/
+/tools/*_log.txt
+/tools/prosthesis_stats.json
+*.pyc
